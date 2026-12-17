@@ -1,0 +1,21 @@
+# Dados reais de funcionários e da folha: nunca versionar
+entrada/
+saida/
+testes/
+salarios.xlsx
+*.pdf
+*.xlsx
+*.xlsm
+*.zip
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Arquivos temporários do Excel e do editor
+~$*
+.claude/
+.vscode/
+.idea/
